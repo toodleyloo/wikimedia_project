@@ -1,0 +1,13 @@
+=== Confluent Cloud API key ===
+
+API key:
+262SMCIG2QF3FI23
+
+API secret:
+cfltzWqnGnPGuWhe9ZG0N3qMF4RaaBq6gFvrUuVuanSu0RXODMFziQtuE0f/7S0Q
+
+Resource:
+lkc-mv8m16q
+
+Bootstrap server:
+pkc-56d1g.eastus.azure.confluent.cloud:9092
